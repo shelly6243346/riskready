@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RiskReady · Sample practice</title>
+  <meta name="description" content="RiskReady sample desk for a fictional dental practice. Inventory, risk register, fix plan, training, vendor agreements, and an evidence binder. Not legal advice.">
+  <meta name="theme-color" content="#102E2A">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/riskready.css">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="app-body">
+  <a class="skip" href="#view">Skip to the desk</a>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="../index.html">
+        <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#1C4F45" stroke="#E1B15A" stroke-width="1"/>
+          <path d="M16 6.2 23.2 8.7v6.4c0 4.6-2.9 8-7.2 9.4-4.3-1.4-7.2-4.8-7.2-9.4V8.7L16 6.2z" fill="#F4F0E7"/>
+          <path d="M12 16.2 14.4 18.6 19.9 12.8" fill="none" stroke="#1C4F45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">RiskReady</span>
+      </a>
+      <p class="side-kicker">Editing</p>
+      <p class="side-practice" id="side-practice">Willow Creek Family Dental</p>
+      <nav class="side-nav" aria-label="Desk">
+        <a href="#dashboard" data-nav="dashboard">Dashboard</a>
+        <a href="#assessment" data-nav="assessment">Risk assessment</a>
+        <a href="#assets" data-nav="assets">Asset inventory</a>
+        <a href="#risks" data-nav="risks">Risk register</a>
+        <a href="#plan" data-nav="plan">Remediation plan</a>
+        <a href="#vendors" data-nav="vendors">Vendors and BAAs</a>
+        <a href="#training" data-nav="training">Staff training</a>
+        <a href="#binder" data-nav="binder">Evidence binder</a>
+      </nav>
+      <div class="side-foot">
+        <button type="button" class="btn btn-line btn-sm" data-action="reset-ask">Restore sample data</button>
+        <div id="reset-box" class="reset-box" hidden>
+          <p>Replace everything saved in this browser with the original Willow Creek sample?</p>
+          <button type="button" class="btn btn-line btn-sm" data-action="reset-cancel">Cancel</button>
+          <button type="button" class="btn btn-primary btn-sm" data-action="reset-confirm">Restore</button>
+        </div>
+        <p class="fine"><a href="../index.html">Back to the site</a><br><a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+      </div>
+    </aside>
+    <div class="workspace">
+      <noscript><p class="sample-banner">Enable JavaScript to use the desk. This demo has no server-side version.</p></noscript>
+      <div id="view"></div>
+    </div>
+  </div>
+  <div id="drawer-slot"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <datalist id="people"></datalist>
+  <script src="../js/app.js"></script>
+</body>
+</html>
